@@ -2,7 +2,7 @@ import React, { useEffect } from 'react'
 
 export const Weather = () => {
     useEffect(()=>{
-        navigator.geolocation.getCurrentPosition();
+        navigator.geolocation.getCurrentPosition(success, error);
     },[])
   return (
     <div>
